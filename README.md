@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> This repository is archived and read-only. No new issues, PRs etc. are possible. Old issues are closed.
+> 
+> **Active development with issue tracker is at https://gitlab.xfce.org/apps/xfdashboard.**
+
 [![License](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://gitlab.xfce.org/apps/xfdashboard/-/blob/master/COPYING)
 
 # xfdashboard
